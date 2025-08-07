@@ -1,17 +1,5 @@
 # Quiz Builder
 
-Modern full-stack application for creating and managing interactive quizzes. Built with NestJS backend and Next.js frontend.
-
-## Features
-
-- **Interactive Quiz Creation** - Build quizzes with multiple question types
-- **Question Types Support** - Boolean (True/False), Input (Text), and Checkbox (Multiple Choice)
-- **Real-time Validation** - Form validation with clear error handling
-- **Responsive Design** - Optimized for all devices
-- **Modern Stack** - Latest technologies and best practices
-- **PostgreSQL Database** - Reliable data storage with Prisma ORM
-- **RESTful API** - Clean and documented API endpoints
-
 ## Tech Stack
 
 ### Backend
